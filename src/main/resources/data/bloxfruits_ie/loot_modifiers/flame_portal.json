@@ -1,0 +1,9 @@
+{
+  "type": "bloxfruits_ie:add_fruit",
+  "conditions": [],
+  "item": "bloxfruits_ie:flame_fruit",
+  "tables": [
+    "minecraft:chests/ruined_portal"
+  ],
+  "chance": 0.08
+}

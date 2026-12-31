@@ -1,0 +1,12 @@
+{
+  "type": "bloxfruits_ie:add_fruit",
+  "conditions": [],
+  "item": "bloxfruits_ie:flame_fruit",
+  "tables": [
+    "minecraft:chests/bastion_treasure",
+    "minecraft:chests/bastion_other",
+    "minecraft:chests/bastion_bridge",
+    "minecraft:chests/bastion_hoglin_stable"
+  ],
+  "chance": 0.08
+}

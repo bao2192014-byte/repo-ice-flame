@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "bloxfruits_ie:block/ice_spike"
+  },
+  "render_type": "minecraft:cutout"
+}

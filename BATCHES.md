@@ -1,0 +1,100 @@
+# Files by batch
+
+## Batch A: build and assets
+* .github/workflows/build.yml
+* build.gradle
+* gradle.properties
+* settings.gradle
+* src/main/resources/META-INF/mods.toml
+* tools/generate_assets.py
+
+## Batch B: core, progression, network, loot
+* src/main/java/com/example/bloxfruits/BloxFruits.java
+* src/main/java/com/example/bloxfruits/Config.java
+* src/main/java/com/example/bloxfruits/fruit/AbilityEntity.java
+* src/main/java/com/example/bloxfruits/fruit/Combat.java
+* src/main/java/com/example/bloxfruits/fruit/FruitActions.java
+* src/main/java/com/example/bloxfruits/fruit/FruitCapability.java
+* src/main/java/com/example/bloxfruits/fruit/FruitData.java
+* src/main/java/com/example/bloxfruits/fruit/FruitEvents.java
+* src/main/java/com/example/bloxfruits/fruit/FruitItem.java
+* src/main/java/com/example/bloxfruits/fruit/FruitKit.java
+* src/main/java/com/example/bloxfruits/fruit/FruitKits.java
+* src/main/java/com/example/bloxfruits/fruit/FruitType.java
+* src/main/java/com/example/bloxfruits/fruit/Motions.java
+* src/main/java/com/example/bloxfruits/fruit/Move.java
+* src/main/java/com/example/bloxfruits/fruit/TempBlocks.java
+* src/main/java/com/example/bloxfruits/network/Network.java
+* src/main/java/com/example/bloxfruits/progression/LevelCurve.java
+* src/main/java/com/example/bloxfruits/progression/Progression.java
+* src/main/java/com/example/bloxfruits/world/loot/AddFruitModifier.java
+* src/main/resources/data/bloxfruits_ie/loot_modifiers/flame_bastion.json
+* src/main/resources/data/bloxfruits_ie/loot_modifiers/flame_fortress.json
+* src/main/resources/data/bloxfruits_ie/loot_modifiers/flame_portal.json
+* src/main/resources/data/bloxfruits_ie/loot_modifiers/flame_pyramid.json
+* src/main/resources/data/bloxfruits_ie/loot_modifiers/ice_buried.json
+* src/main/resources/data/bloxfruits_ie/loot_modifiers/ice_end_city.json
+* src/main/resources/data/bloxfruits_ie/loot_modifiers/ice_igloo.json
+* src/main/resources/data/bloxfruits_ie/loot_modifiers/ice_shipwreck.json
+* src/main/resources/data/forge/loot_modifiers/global_loot_modifiers.json
+
+## Batch C: registry, ice, flame
+* src/main/java/com/example/bloxfruits/ModRegistry.java
+* src/main/java/com/example/bloxfruits/flame/FireBulletEntity.java
+* src/main/java/com/example/bloxfruits/flame/FireColumnEntity.java
+* src/main/java/com/example/bloxfruits/flame/FlameAbilities.java
+* src/main/java/com/example/bloxfruits/flame/FlameEmperorEntity.java
+* src/main/java/com/example/bloxfruits/flame/IgnitedEffect.java
+* src/main/java/com/example/bloxfruits/flame/ScorchedGroundBlock.java
+* src/main/java/com/example/bloxfruits/ice/FrozenEffect.java
+* src/main/java/com/example/bloxfruits/ice/IceAbilities.java
+* src/main/java/com/example/bloxfruits/ice/IceBirdEntity.java
+* src/main/java/com/example/bloxfruits/ice/IceCageBlock.java
+* src/main/java/com/example/bloxfruits/ice/IceSpearEntity.java
+* src/main/java/com/example/bloxfruits/ice/IceSpikeBlock.java
+
+## Batch D: client, models, lang, textures
+* src/main/java/com/example/bloxfruits/client/ClientSetup.java
+* src/main/java/com/example/bloxfruits/client/FruitRenderers.java
+* src/main/java/com/example/bloxfruits/client/hud/ClientFruitData.java
+* src/main/java/com/example/bloxfruits/client/hud/FruitHud.java
+* src/main/resources/assets/bloxfruits_ie/blockstates/ice_cage.json
+* src/main/resources/assets/bloxfruits_ie/blockstates/ice_floor.json
+* src/main/resources/assets/bloxfruits_ie/blockstates/ice_spike.json
+* src/main/resources/assets/bloxfruits_ie/blockstates/scorched_ground.json
+* src/main/resources/assets/bloxfruits_ie/lang/en_us.json
+* src/main/resources/assets/bloxfruits_ie/models/block/ice_cage.json
+* src/main/resources/assets/bloxfruits_ie/models/block/ice_floor.json
+* src/main/resources/assets/bloxfruits_ie/models/block/ice_spike.json
+* src/main/resources/assets/bloxfruits_ie/models/block/scorched_ground.json
+* src/main/resources/assets/bloxfruits_ie/models/item/flame_fruit.json
+* src/main/resources/assets/bloxfruits_ie/models/item/ice_fruit.json
+* src/main/resources/assets/bloxfruits_ie/textures/block/ice_cage.png
+* src/main/resources/assets/bloxfruits_ie/textures/block/ice_floor.png
+* src/main/resources/assets/bloxfruits_ie/textures/block/ice_spike.png
+* src/main/resources/assets/bloxfruits_ie/textures/block/scorched_ground.png
+* src/main/resources/assets/bloxfruits_ie/textures/entity/fire_column.png
+* src/main/resources/assets/bloxfruits_ie/textures/entity/fire_orb.png
+* src/main/resources/assets/bloxfruits_ie/textures/entity/flame_emperor.png
+* src/main/resources/assets/bloxfruits_ie/textures/entity/frost_glow.png
+* src/main/resources/assets/bloxfruits_ie/textures/entity/ice_spear.png
+* src/main/resources/assets/bloxfruits_ie/textures/entity/ice_wing.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/hud_panel_flame.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/hud_panel_ice.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/flame_c.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/flame_f.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/flame_v.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/flame_x.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/flame_z.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/ice_c.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/ice_f.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/ice_v.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/ice_x.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/skill/ice_z.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/slot_cooldown.png
+* src/main/resources/assets/bloxfruits_ie/textures/gui/slot_ready.png
+* src/main/resources/assets/bloxfruits_ie/textures/item/flame_fruit.png
+* src/main/resources/assets/bloxfruits_ie/textures/item/ice_fruit.png
+* src/main/resources/assets/bloxfruits_ie/textures/mob_effect/frozen.png
+* src/main/resources/assets/bloxfruits_ie/textures/mob_effect/ignited.png
+* src/main/resources/pack.mcmeta

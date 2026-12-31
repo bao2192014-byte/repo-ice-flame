@@ -1,0 +1,9 @@
+{
+  "type": "bloxfruits_ie:add_fruit",
+  "conditions": [],
+  "item": "bloxfruits_ie:ice_fruit",
+  "tables": [
+    "minecraft:chests/igloo_chest"
+  ],
+  "chance": 0.2
+}

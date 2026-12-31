@@ -1,0 +1,22 @@
+{
+  "itemGroup.bloxfruits_ie": "Blox Fruits: Ice & Flame",
+  "key.categories.bloxfruits": "Blox Fruits",
+  "item.bloxfruits_ie.ice_fruit": "Ice Fruit",
+  "item.bloxfruits_ie.flame_fruit": "Flame Fruit",
+  "block.bloxfruits_ie.ice_floor": "Ice Floor",
+  "block.bloxfruits_ie.ice_cage": "Ice Cage",
+  "block.bloxfruits_ie.ice_spike": "Ice Spike",
+  "block.bloxfruits_ie.scorched_ground": "Scorched Ground",
+  "effect.bloxfruits_ie.frozen": "Frozen",
+  "effect.bloxfruits_ie.ignited": "Ignited",
+  "key.bloxfruits.z": "Fruit skill Z",
+  "key.bloxfruits.x": "Fruit skill X",
+  "key.bloxfruits.c": "Fruit skill C",
+  "key.bloxfruits.v": "Fruit skill V",
+  "key.bloxfruits.f": "Fruit skill F",
+  "entity.bloxfruits_ie.ice_spear": "Ice Spear",
+  "entity.bloxfruits_ie.ice_bird": "Ice Bird",
+  "entity.bloxfruits_ie.fire_bullet": "Fire Bullet",
+  "entity.bloxfruits_ie.fire_column": "Fire Column",
+  "entity.bloxfruits_ie.flame_emperor": "Flame Emperor"
+}
